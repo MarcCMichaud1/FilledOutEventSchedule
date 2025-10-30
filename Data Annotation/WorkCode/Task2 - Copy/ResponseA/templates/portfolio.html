@@ -1,0 +1,18 @@
+<!-- templates/about.html, templates/portfolio.html, templates/contact.html -->
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>Portfolio</h1>
+    <div class="projects">
+        <div class="project">
+            <img src="{{ url_for('static', filename='images/project1.png') }}" alt="Project 1">
+            <h2>Project 1</h2>
+            <p>A brief description of project 1.</p>
+        </div>
+        <div class="project">
+            <img src="{{ url_for('static', filename='images/project2.png') }}" alt="Project 2">
+            <h2>Project 2</h2>
+            <p>A brief description of project 2.</p>
+        </div>
+    </div>
+{% endblock %}

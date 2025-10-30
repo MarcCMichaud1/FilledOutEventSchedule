@@ -1,0 +1,14 @@
+<!-- templates/about.html -->
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>About Me</h1>
+    <p>Welcome to my freelance programming services. I'm a skilled programmer with experience in a variety of programming languages and technologies.</p>
+    <form method="POST" enctype="multipart/form-data">
+        <div class="resume-upload">
+            <label for="resume">Upload Resume (PDF):</label>
+            <input type="file" id="resume" name="resume" accept=".pdf">
+        </div>
+        <input type="submit" value="Upload Resume">
+    </form>
+{% endblock %}
